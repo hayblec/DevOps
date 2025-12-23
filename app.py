@@ -1,3 +1,4 @@
+# DevOps course Flask application
 from flask import Flask
 
 app = Flask(__name__)
@@ -6,6 +7,11 @@ app = Flask(__name__)
 @app.route('/')
 def hello():
     return "Hello and Welcome to Thinknyx DevOps Associate Program"
+
+
+@app.route("/services")
+def services():
+    return "Our Services Include DevOps Consulting, Training, and Support"
 
 
 if __name__ == "__main__":
